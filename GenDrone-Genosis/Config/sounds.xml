@@ -1,0 +1,175 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configs>
+    <append xpath="/Sounds">
+        <SoundDataNode name="gdvoice_genosis_drone_command">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_AightAndIMeanThatIronically" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_IfYouSaySo" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_LikeIHaveAChoice" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_SighFine" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_genosis_drone_empty">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_OutOfMedical" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_Allahkhazam" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_WhatDoYouWantMeToBandageYouWith" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_OnYoureOwn" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_genosis_drone_enemy_sense">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_LookZombies" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_HeyListen" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_XPWithLegs" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_Reload" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_Danger" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_genosis_drone_enemy_engauge">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_AimForTheDick" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_HopeYoureReady" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_WatchYourHealth" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_BoomHeadShot" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_genosis_drone_greeting">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_WhatCanIDoYaFor" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_HowCanIHelp" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_Sup" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_ThisHadBetterBeGood" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_genosis_drone_heal">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_Stimpack" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_Clear" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_TryNotGettingHitByZombies" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_PutABedrollDown" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_genosis_drone_other">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_Umm" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_Crisis" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_DroneDick" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_LadyDrones" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_genosis_drone_shutdown">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_OwImFine" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_DroneDown" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_EscourtQuests" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_TakeANap" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_genosis_drone_take">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_WatchThoseHands" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_WhereYourePuttingMe" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_18Inches" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_CouldUseANap" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_genosis_drone_takefail">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_CarryingShit" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_AreYouForgettingSomething" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_EmptyInventoryFirst" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_NopeTryAgain" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_genosis_drone_wakeup">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_HowsItGoing" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_Yo" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_GenosisHere" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_YawnAlright" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_genosis_drone_attack">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_Drone.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_AimForTheDick" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_HopeYoureReady" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_WatchYourHealth" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_BoomHeadShot" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_genosis_drone_attack_stun">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_Drone.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_AimForTheDick" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_HopeYoureReady" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_WatchYourHealth" />
+            <AudioClip ClipName="#@modfolder:Resources/GenDroneSounds.unity3d?GenDrone_BoomHeadShot" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+    </append>
+</configs>
